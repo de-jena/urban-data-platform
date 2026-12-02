@@ -21,7 +21,9 @@ has to return a mapping-friendly JSON (`docs/chirpstack/payload-decoder-leitfade
 - **Explicit**: a `resources` element per value with `eType` and the `valueFeature` path. Needed
   where the resource name differs from the decoder member (`temperature` ← `temp_SOIL_f`); the
   profiles still on their vendor decoders are written this way and switch to automatic resources
-  when their decoder is reworked.
+  when their decoder is reworked. A renamed resource starts a new history, so a profile whose
+  history has to continue keeps its resource names this way (`PMX TCR`: `totalCount` ←
+  `udcTotalCount`).
 
 The IoTraffic counting lines read an EMF map (`lines`, keyed `line_N`) with a
 `collectionFilter` per service; see `docs/chirpstack/chirpstack-connector.md`.

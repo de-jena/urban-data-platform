@@ -26,30 +26,63 @@
     <elevationRef xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//RxInfo/location"/>
     <elevationRef xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//GatewayLocation/altitude"/>
   </admin>
+  <!-- resource names of the former decoder, so the history continues -->
   <services mid="counter">
     <timestamp strategy="NOW"/>
     <name name="counter"/>
-    <!-- only these attributes of object, as resources of this service -->
-    <referencedResource xsi:type="sensinactMapping:ReferenceMapping" exclude="false">
-      <featurePath xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
-      <filter xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/udcTotalCount"/>
-      <filter xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/udcLtrCount"/>
-      <filter xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/udcRtlCount"/>
-      <filter xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/udcLtrAverageSpeedKmh"/>
-      <filter xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/udcRtlAverageSpeedKmh"/>
-    </referencedResource>
+    <resources name="totalCount" mid="totalCount">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/udcTotalCount"/>
+    </resources>
+    <resources name="ltrCount" mid="ltrCount">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/udcLtrCount"/>
+    </resources>
+    <resources name="ltrAvgSpeedKmh" mid="ltrAvgSpeedKmh">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/udcLtrAverageSpeedKmh"/>
+    </resources>
+    <resources name="rtlCount" mid="rtlCount">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/udcRtlCount"/>
+    </resources>
+    <resources name="rtlAvgSpeedKmh" mid="rtlAvgSpeedKmh">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/udcRtlAverageSpeedKmh"/>
+    </resources>
   </services>
   <services mid="status">
     <timestamp strategy="NOW"/>
     <name name="status"/>
-    <!-- only these attributes of object, as resources of this service -->
-    <referencedResource xsi:type="sensinactMapping:ReferenceMapping" exclude="false">
-      <featurePath xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
-      <filter xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/supplyVoltage"/>
-      <filter xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/counterType"/>
-      <filter xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/payloadType"/>
-      <filter xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/intervalEndHourUtc"/>
-      <filter xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/intervalEndMinuteUtc"/>
-    </referencedResource>
+    <resources name="volts" mid="volts">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/supplyVoltage"/>
+    </resources>
+    <resources name="counterKind" mid="counterKind">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/counterType"/>
+    </resources>
+    <resources name="payloadType" mid="payloadType">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/payloadType"/>
+    </resources>
+    <resources name="intervalEndHourUtc" mid="intervalEndHourUtc">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/intervalEndHourUtc"/>
+    </resources>
+    <resources name="intervalEndMinuteUtc" mid="intervalEndMinuteUtc">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/intervalEndMinuteUtc"/>
+    </resources>
   </services>
 </sensinactMapping:ProviderMapping>
