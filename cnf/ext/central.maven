@@ -67,7 +67,9 @@ io.dropwizard.metrics:metrics-core:4.2.19
 org.slf4j:slf4j-api:2.0.11
 org.slf4j:slf4j-simple:2.0.11
 org.apache.felix:org.apache.felix.webconsole:5.0.12
-org.apache.aries.typedevent:org.apache.aries.typedevent.bus:1.0.1
+org.apache.aries.typedevent:org.apache.aries.typedevent.bus:1.1.0-RC1
+# imported by the sensiNact gateway
+org.jspecify:jspecify:1.0.0
 org.apache.aries.component-dsl:org.apache.aries.component-dsl.component-dsl:1.2.2
 org.apache.felix:org.apache.felix.configadmin.plugin.interpolation:1.2.8
 org.apache.felix:org.apache.felix.scr:2.2.12
