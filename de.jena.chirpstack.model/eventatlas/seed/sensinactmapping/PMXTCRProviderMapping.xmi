@@ -55,6 +55,82 @@
       <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
       <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/udcRtlAverageSpeedKmh"/>
     </resources>
+    <!-- one uplink per counter type; the categories have their own resources -->
+    <resources name="cat1TotalCount" mid="cat1TotalCount">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/cat1TotalCount"/>
+    </resources>
+    <resources name="cat1LtrCount" mid="cat1LtrCount">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/cat1LtrCount"/>
+    </resources>
+    <resources name="cat1LtrAvgSpeedKmh" mid="cat1LtrAvgSpeedKmh">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/cat1LtrAverageSpeedKmh"/>
+    </resources>
+    <resources name="cat1RtlCount" mid="cat1RtlCount">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/cat1RtlCount"/>
+    </resources>
+    <resources name="cat1RtlAvgSpeedKmh" mid="cat1RtlAvgSpeedKmh">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/cat1RtlAverageSpeedKmh"/>
+    </resources>
+    <resources name="cat2TotalCount" mid="cat2TotalCount">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/cat2TotalCount"/>
+    </resources>
+    <resources name="cat2LtrCount" mid="cat2LtrCount">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/cat2LtrCount"/>
+    </resources>
+    <resources name="cat2LtrAvgSpeedKmh" mid="cat2LtrAvgSpeedKmh">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/cat2LtrAverageSpeedKmh"/>
+    </resources>
+    <resources name="cat2RtlCount" mid="cat2RtlCount">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/cat2RtlCount"/>
+    </resources>
+    <resources name="cat2RtlAvgSpeedKmh" mid="cat2RtlAvgSpeedKmh">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/cat2RtlAverageSpeedKmh"/>
+    </resources>
+    <resources name="cat3TotalCount" mid="cat3TotalCount">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/cat3TotalCount"/>
+    </resources>
+    <resources name="cat3LtrCount" mid="cat3LtrCount">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/cat3LtrCount"/>
+    </resources>
+    <resources name="cat3LtrAvgSpeedKmh" mid="cat3LtrAvgSpeedKmh">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/cat3LtrAverageSpeedKmh"/>
+    </resources>
+    <resources name="cat3RtlCount" mid="cat3RtlCount">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/cat3RtlCount"/>
+    </resources>
+    <resources name="cat3RtlAvgSpeedKmh" mid="cat3RtlAvgSpeedKmh">
+      <eType xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EDouble"/>
+      <valueFeature xsi:type="ecore:EReference" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRUplink/object"/>
+      <valueFeature xsi:type="ecore:EAttribute" href="https://model.data.jena.de/chirpstack/uplink/1.0#//PMXTCRObject/cat3RtlAverageSpeedKmh"/>
+    </resources>
   </services>
   <services mid="status">
     <timestamp strategy="NOW"/>
