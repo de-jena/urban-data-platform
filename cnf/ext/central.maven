@@ -93,11 +93,14 @@ org.objenesis:objenesis:3.3
 # their closure as pinned by event.atlas' eventatlas.runtime_docker.bndrun. Snapshots come from
 # central.sonatype.com (second snapshotUrl of this repository).
 org.eclipse.fennec.event.atlas:org.eclipse.fennec.event.atlas.mapping:1.0.0-SNAPSHOT
+org.eclipse.fennec.event.atlas:org.eclipse.fennec.event.atlas.mapping.ocl:1.0.0-SNAPSHOT
 org.eclipse.fennec.event.atlas:org.eclipse.fennec.event.atlas.mapping.docker.config:1.0.0-SNAPSHOT
 org.eclipse.fennec.event.atlas:org.eclipse.fennec.event.atlas.deployment:1.0.0-SNAPSHOT
 org.eclipse.fennec.event.atlas:org.eclipse.fennec.event.atlas.southbound.common:1.0.0-SNAPSHOT
 org.eclipse.fennec.event.atlas:org.eclipse.fennec.event.atlas.mqtt.southbound.adapter:1.0.0-SNAPSHOT
 org.eclipse.fennec.event.atlas:org.eclipse.fennec.event.atlas.rest.southbound.adapter:1.0.0-SNAPSHOT
+# the configuration model the deployment bundle imports (eclipse-fennec/fennec.models)
+org.eclipse.fennec.models:org.eclipse.fennec.atlas.configuration.model:1.0.0-SNAPSHOT
 
 # Model Atlas client: mappings are read from the Model Atlas scope `udp` over REST.
 org.eclipse.fennec.model.atlas:org.eclipse.fennec.model.atlas.rest.client.api:0.1.0-SNAPSHOT
@@ -112,8 +115,8 @@ org.eclipse.fennec.emf:org.eclipse.fennec.emf.osgi.component.minimal:1.1.0-SNAPS
 org.eclipse.fennec.emf:org.eclipse.fennec.emf.osgi.eobject.registry:1.1.0-SNAPSHOT
 org.eclipse.fennec.emf:org.eclipse.fennec.emf.osgi.metadata:1.1.0-SNAPSHOT
 # EMF the 1.1.0 line imports (the fennecEMF library indexes 2.44 / 2.41 / 2.39).
-org.eclipse.emf:org.eclipse.emf.common:2.46.0
-org.eclipse.emf:org.eclipse.emf.ecore:2.43.0
+org.eclipse.emf:org.eclipse.emf.common:2.47.0
+org.eclipse.emf:org.eclipse.emf.ecore:2.44.0
 org.eclipse.emf:org.eclipse.emf.ecore.xmi:2.41.0
 
 # EMF JSON codec that registers the `json` resource factory for JSON ingest channels.
